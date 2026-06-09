@@ -1,0 +1,12 @@
+venv/
+.env
+output/
+*.csv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+service-account*.json
+*.json
+!package.json
